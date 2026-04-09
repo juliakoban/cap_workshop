@@ -1,0 +1,11 @@
+ID,country_code,name,capital,population,createdAt,createdBy,modifiedAt,modifiedBy
+24774827-1313-4563-ab4b-893a73b4df5b,327,name-24774827,capital-24774827,22,2005-01-24T00:00:00.000Z,createdBy.er0dn@example.net,2016-06-06T00:00:00.000Z,modifiedBy.er0dn@example.com
+24774828-52ad-46b9-b2ae-5e6ece956636,327,name-24774828,capital-24774828,63,2017-03-12T00:00:00.000Z,createdBy.er0do@example.com,2018-12-28T00:00:00.000Z,modifiedBy.er0do@example.net
+24774829-6ee4-47d2-a6e7-78454fcb0dbe,327,name-24774829,capital-24774829,95,2004-07-30T00:00:00.000Z,createdBy.er0dp@example.com,2022-02-24T00:00:00.000Z,modifiedBy.er0dp@example.org
+24774830-50e7-4a61-873e-a138b6f07a07,327,name-24774830,capital-24774830,25,2013-06-15T00:00:00.000Z,createdBy.er0dq@example.net,2005-07-10T00:00:00.000Z,modifiedBy.er0dq@example.org
+24774831-0379-403d-8387-9a23c0201bde,327,name-24774831,capital-24774831,97,2011-12-16T00:00:00.000Z,createdBy.er0dr@example.net,2017-09-03T00:00:00.000Z,modifiedBy.er0dr@example.net
+24774832-0be8-4e16-8198-5977694f9f54,327,name-24774832,capital-24774832,37,2014-10-14T00:00:00.000Z,createdBy.er0ds@example.net,2021-09-09T00:00:00.000Z,modifiedBy.er0ds@example.com
+24774833-513e-45bd-8b3d-98cebdfc116a,327,name-24774833,capital-24774833,97,2002-06-05T00:00:00.000Z,createdBy.er0dt@example.com,2021-12-23T00:00:00.000Z,modifiedBy.er0dt@example.org
+24774834-626d-4a6b-b84c-6b665da33bcd,327,name-24774834,capital-24774834,52,2021-09-27T00:00:00.000Z,createdBy.er0du@example.net,2001-06-11T00:00:00.000Z,modifiedBy.er0du@example.com
+24774835-34dc-4bdc-8cf4-7cfe60205373,327,name-24774835,capital-24774835,21,2018-11-24T00:00:00.000Z,createdBy.er0dv@example.org,2010-05-24T00:00:00.000Z,modifiedBy.er0dv@example.org
+24774836-dd21-4c1f-bf4a-77a1b8c4e99a,327,name-24774836,capital-24774836,28,2013-05-13T00:00:00.000Z,createdBy.er0dw@example.org,2011-10-20T00:00:00.000Z,modifiedBy.er0dw@example.com
